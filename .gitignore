@@ -1,0 +1,18 @@
+# Environment variables (API Keys - மிக முக்கியம்)
+.env
+
+# Python Virtual Environment
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated FAISS vector index
+faiss_index/
+
+# VS Code & OS temporary files
+.vscode/
+.DS_Store
+Thumbs.db
